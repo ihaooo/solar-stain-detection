@@ -162,9 +162,10 @@
 
 #### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+### 1. 配置开发环境
+  步骤参考https://www.kendryte.com/k230_canmv/dev/zh/CanMV-K230%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97.html 进行开发固件和开发工具的配置
+### 2. 关于模型
+  模型训练步骤参考https://www.kendryte.com/web/CloudPlatDoc.html，可通过对数据集的优化实现模型的优化
 
 #### 使用说明
 
