@@ -167,25 +167,31 @@
 ### 2. 关于模型
   模型训练步骤参考https://www.kendryte.com/web/CloudPlatDoc.html，可通过对数据集的优化实现模型的优化
 
-#### 使用说明
+## 技术亮点
+### 双通道图像处理：
+  同时处理显示图像和推理图像
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+### 传感器容错机制：
+  自动恢复异常传感器连接
 
-#### 参与贡献
+### 智能内存管理：
+  定期回收内存防止泄漏
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+### 动态OSD显示：
+  实时更新检测结果和环境数据
 
+### 多优先级评估：
+  综合评估多种污渍的清洁优先级
 
-#### 特技
+## 故障排除
+### 传感器未检测到：
+  检查接线、供电和I2C地址配置
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+### 内存不足：
+  减少模型复杂度或增加内存回收频率
+
+### 检测精度低：
+  调整置信度和NMS阈值参数
+
+### 显示异常：
+  确认显示模式配置(LCD/HDMI)
